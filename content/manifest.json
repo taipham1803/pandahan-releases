@@ -1,22 +1,30 @@
 {
  "schema": 1,
- "updated": "2026-12-10T17:12:34Z",
+ "updated": "2026-12-10T22:20:40Z",
  "packs": [
   {
-   "id": "hsk1",
-   "version": 2,
+   "id": "grammar",
+   "version": 1,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v2/hsk1-v2.aar",
-   "sha256": "5a94a724323aaa88b20f3f190c0972d75e31639a688270d4bb33d240fe6009e0",
-   "size": 868785
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-grammar-v1/grammar-v1.aar",
+   "sha256": "a9c62ea646d96fc3bfd7a17ad9bd3cac3b411f152c7a7a9b377ff1c789aa5589",
+   "size": 2512951
+  },
+  {
+   "id": "hsk1",
+   "version": 3,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v3/hsk1-v3.aar",
+   "sha256": "933cefc9144f9e68e713b2a031cf64e291b3bcdcadc727b7be3373521093ff8b",
+   "size": 869172
   },
   {
    "id": "hsk2",
-   "version": 1,
+   "version": 2,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk2-v1/hsk2-v1.aar",
-   "sha256": "bef2305d52ca7d3deb8bfdac936bc5b708d3263fcc27ce8b3fe5b1902e3e4522",
-   "size": 1232146
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk2-v2/hsk2-v2.aar",
+   "sha256": "980e854ed2ed6ec00aa2ecac411a49f0c25e48b8513791ce6ad44b168fa11b91",
+   "size": 1232873
   },
   {
    "id": "pinyin",
@@ -25,6 +33,14 @@
    "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-pinyin-v1/pinyin-v1.aar",
    "sha256": "4d2c13011d2d06481e072a0104732a9ca52ff77b7fab5936fd92b36c76ef356e",
    "size": 13365
+  },
+  {
+   "id": "stories",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-stories-v1/stories-v1.aar",
+   "sha256": "871522c73f4d4bdce4fb44db2c09e43642f5e2a195096c51459e23401d7147f9",
+   "size": 1920847
   },
   {
    "id": "words-hsk12",
