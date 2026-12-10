@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "updated": "2026-12-10T14:08:55Z",
+ "packs": [
+  {
+   "id": "hsk1",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v1/hsk1-v1.aar",
+   "sha256": "a91450fa9b614c890c5b902229e37bb619ed4643787ef7e305a5fd428a763a84",
+   "size": 21002
+  }
+ ]
+}
