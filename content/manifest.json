@@ -1,14 +1,54 @@
 {
  "schema": 1,
- "updated": "2026-12-10T14:11:41Z",
+ "updated": "2026-12-10T17:07:51Z",
  "packs": [
   {
    "id": "hsk1",
+   "version": 2,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v2/hsk1-v2.aar",
+   "sha256": "5a94a724323aaa88b20f3f190c0972d75e31639a688270d4bb33d240fe6009e0",
+   "size": 868785
+  },
+  {
+   "id": "hsk2",
    "version": 1,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v1/hsk1-v1.aar",
-   "sha256": "a91450fa9b614c890c5b902229e37bb619ed4643787ef7e305a5fd428a763a84",
-   "size": 21002
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk2-v1/hsk2-v1.aar",
+   "sha256": "bef2305d52ca7d3deb8bfdac936bc5b708d3263fcc27ce8b3fe5b1902e3e4522",
+   "size": 1232146
+  },
+  {
+   "id": "pinyin",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-pinyin-v1/pinyin-v1.aar",
+   "sha256": "4d2c13011d2d06481e072a0104732a9ca52ff77b7fab5936fd92b36c76ef356e",
+   "size": 13365
+  },
+  {
+   "id": "words-hsk12",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-words-hsk12-v1/words-hsk12-v1.aar",
+   "sha256": "d05c123f8dbecdc956d31a0161d2ef666a6657e5c8c4cccc2e82d47105d7d6ac",
+   "size": 2734879
+  },
+  {
+   "id": "words-hsk36",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-words-hsk36-v1/words-hsk36-v1.aar",
+   "sha256": "74365ddcb21bbf1befa7d50dc3cd4a3badedcc8787d897cbd25f1e432bfb0db2",
+   "size": 9541913
+  },
+  {
+   "id": "words-hsk79",
+   "version": 1,
+   "min_app": "1.0.0",
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-words-hsk79-v1/words-hsk79-v1.aar",
+   "sha256": "68465bc21f242693462a84cefeacffebfa52b18bb8042f0688fd0f0d56f5b1a0",
+   "size": 14023656
   }
  ]
 }
