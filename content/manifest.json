@@ -1,30 +1,30 @@
 {
  "schema": 1,
- "updated": "2026-12-10T22:20:40Z",
+ "updated": "2026-12-11T04:43:04Z",
  "packs": [
   {
    "id": "grammar",
-   "version": 1,
+   "version": 2,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-grammar-v1/grammar-v1.aar",
-   "sha256": "a9c62ea646d96fc3bfd7a17ad9bd3cac3b411f152c7a7a9b377ff1c789aa5589",
-   "size": 2512951
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-grammar-v2/grammar-v2.aar",
+   "sha256": "4f87441bd60609053c3d360e01e1992a552c43db21f8b19b5802d7330c199b1f",
+   "size": 2513407
   },
   {
    "id": "hsk1",
-   "version": 3,
+   "version": 4,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v3/hsk1-v3.aar",
-   "sha256": "933cefc9144f9e68e713b2a031cf64e291b3bcdcadc727b7be3373521093ff8b",
-   "size": 869172
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk1-v4/hsk1-v4.aar",
+   "sha256": "038629342a22e48f60fe2b3d6ecb01fb5264ffc0329e79e73daed0355c207f8f",
+   "size": 870432
   },
   {
    "id": "hsk2",
-   "version": 2,
+   "version": 3,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk2-v2/hsk2-v2.aar",
-   "sha256": "980e854ed2ed6ec00aa2ecac411a49f0c25e48b8513791ce6ad44b168fa11b91",
-   "size": 1232873
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-hsk2-v3/hsk2-v3.aar",
+   "sha256": "5f08c72f0f12ae409933604dda24543efa477a4a5689bf4e9bf1958a9a6f17b8",
+   "size": 1236318
   },
   {
    "id": "pinyin",
@@ -36,11 +36,11 @@
   },
   {
    "id": "stories",
-   "version": 1,
+   "version": 2,
    "min_app": "1.0.0",
-   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-stories-v1/stories-v1.aar",
-   "sha256": "871522c73f4d4bdce4fb44db2c09e43642f5e2a195096c51459e23401d7147f9",
-   "size": 1920847
+   "url": "https://github.com/taipham1803/pandahan-releases/releases/download/content-stories-v2/stories-v2.aar",
+   "sha256": "8b39f1b36b9b308ed692ab33068a2d2a8715c96e52f259d5145483466f4bee21",
+   "size": 1925228
   },
   {
    "id": "words-hsk12",
