@@ -136,3 +136,10 @@ footer a{color:#fff}
 .lane li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-weight:700;counter-increment:s}
 .lane li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sun);color:#3A1F1C;margin-right:8px;font-weight:800}
 .lane small{display:block;font-weight:500;color:var(--muted)}
+/* M9: papercraft hero video and app showcase */
+.visual{position:relative}
+.hero-video{display:block;margin:0 auto;animation:none}
+.showcase{margin:0 auto 32px;max-width:960px;text-align:center}
+.showcase video{width:100%;aspect-ratio:16/9;border-radius:24px;background:#E23D3D;box-shadow:0 24px 50px rgba(90,30,20,.22)}
+.showcase figcaption{font-weight:700;color:var(--muted);margin-top:10px}
+.mascot-hero{border-radius:28%;position:absolute}
